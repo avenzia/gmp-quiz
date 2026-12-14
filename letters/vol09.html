@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DI Letter · VOL.09</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="letter.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="nav-brand" href="../index.html#top">
+      <span class="nav-badge"><span>3D</span><span>3O</span></span>
+      <span class="full">GMP&nbsp;Training&nbsp;·&nbsp;S1&nbsp;Plant</span>
+    </a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="../index.html#di-letter" data-k="navLetter">DI 레터</a>
+        <a href="../index.html#di-quiz" data-k="navQuiz">DI 퀴즈</a>
+      </div>
+      <div class="langsel" role="group" aria-label="Language">
+        <button class="langbtn" data-l="ko">한</button>
+        <button class="langbtn" data-l="en">EN</button>
+        <button class="langbtn" data-l="vn">VN</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<article>
+  <div class="crumb"><a href="../index.html#di-letter" data-k="crumb">← 데이터 완전성 레터 목록</a></div>
+  <div id="art"></div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <div data-k="footer">본 포털은 사내 GMP · 데이터 완전성 교육 목적으로 제작되었습니다.</div>
+    <div><b>3D 3O</b> · S1 Plant Data Management Team</div>
+  </div>
+</footer>
+
+<script>
+window.LETTER = {
+  vol:"VOL.09", date:"2026.12", readmin:6,
+  tags:["#DataIntegrity","#EnvironmentalMonitoring","#Microbiology","#Complete","#FDA2026"],
+  title:{ko:`채취하지 않은 검체, 바뀐 플레이트 — 버리면 사라지는 기록`, en:`The sample never taken, the plate swapped out`, vn:`Mẫu chưa từng lấy, đĩa thạch bị thay`},
+  series:{ko:`현장 이야기 · 미생물 편 — 2026년 FDA가 본 것`, en:`Stories from the floor · Microbiology — what FDA saw in 2026`, vn:`Chuyện hiện trường · Vi sinh — điều FDA đã thấy trong năm 2026`},
+  intro:{
+    ko:`이번 호 주제는 <b>Complete(완전) · Accurate(정확)</b> — 플레이트는 물리적 객체입니다. 버려지는 순간, 손으로 적은 숫자가 그 결과의 유일한 기록이 됩니다.`,
+    en:`This issue is about <b>Complete</b> and <b>Accurate</b> data — a plate is a physical object. The moment it is discarded, the number written by hand is the only record of that result.`,
+    vn:`Số này nói về <b>Complete (đầy đủ)</b> và <b>Accurate (chính xác)</b> — đĩa thạch là một vật thể. Khoảnh khắc nó bị bỏ đi, con số viết tay trở thành bằng chứng duy nhất của kết quả đó.`
+  },
+  blocks:[
+    {type:"figure", img:"img/v09_hero.webp", cap:{
+      ko:`무균 충전실의 환경 모니터링. QC 미생물 담당 Mr. Plate가 계획표를 들고 낙하균 플레이트를 놓습니다.`,
+      en:`Environmental monitoring in the aseptic filling room. QC microbiologist Mr. Plate sets a settle plate, sampling plan in hand.`,
+      vn:`Giám sát môi trường trong phòng chiết rót vô trùng. Chuyên viên vi sinh QC Mr. Plate đặt đĩa lắng, tay cầm kế hoạch lấy mẫu.`}},
+
+    {type:"lead", text:{
+      ko:`그날은 배치가 두 건 겹쳤고, 교대 시간은 빠듯했습니다. 계획표의 <strong>마지막 한 지점</strong>을 놓친 채 Mr. Plate는 구역을 나왔습니다. 탈의를 마치고 기록지를 쓰던 순간, 그는 잠시 망설였습니다. <strong>"그 지점은 늘 0이었는데… 채취한 걸로 적으면 안 되나?"</strong>`,
+      en:`Two batches overlapped that day and the shift change was tight. Mr. Plate left the area having missed <strong>one last point</strong> on the plan. Degowned, filling in the record sheet, he hesitated for a moment: <strong>"That point is always zero anyway… can't I just write it as sampled?"</strong>`,
+      vn:`Hôm đó hai lô chồng lịch và giờ giao ca rất gấp. Mr. Plate rời khu vực khi đã bỏ sót <strong>một điểm cuối cùng</strong> trong kế hoạch. Sau khi thay đồ, lúc điền phiếu ghi chép, anh khựng lại: <strong>"Điểm đó lúc nào chẳng bằng 0… ghi là đã lấy mẫu thì sao nhỉ?"</strong>`}},
+
+    {type:"hr"},
+
+    {type:"h2", text:{ko:`"늘 0이었으니까" — 가장 위험한 문장`, en:`"It's always zero" — the most dangerous sentence`, vn:`"Lúc nào chẳng bằng 0" — câu nói nguy hiểm nhất`}},
+
+    {type:"figure", img:"img/v09_scene1_record.webp", cap:{
+      ko:`인큐베이터 앞에서 채워지는 기록지. 숫자는 쉽게 적히지만, 그 뒤에 플레이트가 없다면 그것은 데이터가 아닙니다.`,
+      en:`The record sheet filled in beside the incubator. A number is easy to write — but with no plate behind it, it isn't data.`,
+      vn:`Phiếu ghi chép được điền bên cạnh tủ ấm. Viết một con số thì dễ — nhưng nếu phía sau không có đĩa thạch, đó không phải là dữ liệu.`}},
+
+    {type:"p", text:{
+      ko:`환경 모니터링 데이터는 <strong>그 구역이 무균 상태로 관리되고 있었다는 증거</strong>입니다. 채취하지 않은 지점에 '0'을 적는 순간, 그 증거는 사실이 아닌 문서가 됩니다. 더 무서운 것은 <strong>그 0이 진짜였는지 아무도 영원히 알 수 없다</strong>는 점입니다. 실제로 그날 그 지점에 오염이 있었다면? 우리는 이미 그 배치를 출하했을 것입니다.`,
+      en:`Environmental monitoring data is <strong>the evidence that the area was being held in an aseptic state</strong>. The moment a '0' is written for a point that was never sampled, that evidence becomes a document that isn't true. Worse still, <strong>no one will ever know whether that zero was real</strong>. What if there had been contamination at that point that day? The batch would already have shipped.`,
+      vn:`Dữ liệu giám sát môi trường là <strong>bằng chứng cho thấy khu vực đó được duy trì trong trạng thái vô trùng</strong>. Khoảnh khắc một số '0' được ghi cho điểm chưa từng lấy mẫu, bằng chứng đó trở thành tài liệu không đúng sự thật. Đáng sợ hơn, <strong>sẽ không ai còn biết số 0 ấy có thật hay không</strong>. Nếu hôm đó điểm đó thực sự bị nhiễm thì sao? Lô hàng hẳn đã xuất xưởng rồi.`}},
+
+    {type:"p", text:{
+      ko:`크로마토그래피 데이터는 전자 파일과 점검 기록을 남깁니다. 그러나 <strong>미생물 플레이트는 사람이 눈으로 세고 손으로 적는 물리적 객체</strong>입니다. 플레이트를 버리면, 남는 것은 손으로 쓴 숫자 하나뿐입니다. 그래서 미생물 기록은 데이터 완전성에서 가장 약한 고리이자, 가장 많이 지적받는 영역입니다.`,
+      en:`Chromatography leaves an electronic file and an audit trail. A <strong>microbiology plate, by contrast, is a physical object counted by eye and written down by hand</strong>. Discard the plate and all that remains is one handwritten number. That is why microbiology records are the weakest link in data integrity — and the most frequently cited.`,
+      vn:`Sắc ký để lại tệp điện tử và nhật ký kiểm tra. Ngược lại, <strong>đĩa thạch vi sinh là một vật thể được đếm bằng mắt và ghi bằng tay</strong>. Bỏ đĩa đi thì chỉ còn lại một con số viết tay. Vì thế hồ sơ vi sinh là mắt xích yếu nhất của tính toàn vẹn dữ liệu — và cũng là lĩnh vực bị chỉ ra nhiều nhất.`}},
+
+    {type:"h2", text:{ko:`2026년, FDA가 실제로 본 것`, en:`What FDA actually saw in 2026`, vn:`Điều FDA thực sự đã thấy trong năm 2026`}},
+
+    {type:"figure", img:"img/v09_scene2_recon.webp", cap:{
+      ko:`기록지와 인큐베이터 속 실물을 하나씩 맞춰 보는 QA의 Mr. Trail. 숫자와 플레이트가 서로를 증명해야 합니다.`,
+      en:`QA's Mr. Trail matching the record sheet against the plates actually in the incubator. The number and the plate must corroborate each other.`,
+      vn:`Mr. Trail của QA đối chiếu phiếu ghi chép với số đĩa thực tế trong tủ ấm. Con số và đĩa thạch phải chứng minh cho nhau.`}},
+
+    {type:"p", text:{
+      ko:`이것은 가상의 걱정이 아닙니다. 2026년 FDA 의약품 제조품질 경고서한 96건 중 <strong>24건이 데이터 완전성을 지적</strong>했고, 그중 <strong>11건이 미생물 시험·환경 모니터링 기록</strong>을 중심에 두었습니다. 컴퓨터 시스템 관련 지적은 8건뿐이었습니다. <strong>문제는 소프트웨어가 아니라 종이와 플레이트에서 더 많이 나왔습니다.</strong>`,
+      en:`This is not a hypothetical worry. Of the 96 FDA drug manufacturing-quality warning letters in 2026, <strong>24 cited data integrity</strong>, and <strong>11 of those centred on microbiology or environmental monitoring records</strong>. Only 8 involved computer systems. <strong>The failures came far more from paper and plates than from software.</strong>`,
+      vn:`Đây không phải nỗi lo giả định. Trong 96 thư cảnh báo về chất lượng sản xuất thuốc của FDA năm 2026, <strong>24 thư nêu vấn đề tính toàn vẹn dữ liệu</strong>, và <strong>11 trong số đó xoay quanh hồ sơ vi sinh hoặc giám sát môi trường</strong>. Chỉ 8 thư liên quan đến hệ thống máy tính. <strong>Sai sót đến từ giấy tờ và đĩa thạch nhiều hơn hẳn so với phần mềm.</strong>`}},
+
+    {type:"check", head:{ko:`FDA가 2026년에 지적한 네 가지 장면`, en:`Four scenes FDA cited in 2026`, vn:`Bốn tình huống FDA đã nêu trong năm 2026`}, items:[
+      {ko:`<strong>채취되지 않은 검체의 집락 수</strong> — 한 무균 제조소(2026년 8월)에서, 환경 모니터링 검체가 채취·배양된 것으로 기록되고 집락 수까지 적혔지만, 분석자들은 나중에 그 검체를 채취한 적이 없다고 확인했습니다. 다른 제조소(5월)에서도 같은 유형이 적발됐습니다.`,
+       en:`<strong>Colony counts for samples never collected.</strong> At one sterile site (August 2026), environmental monitoring samples were logged as collected and incubated, with counts recorded — yet analysts later confirmed the samples had never been taken. The same pattern appeared at another site in May.`,
+       vn:`<strong>Số khuẩn lạc cho mẫu chưa từng lấy.</strong> Tại một nhà máy vô trùng (tháng 8/2026), các mẫu giám sát môi trường được ghi là đã lấy và ủ, kèm cả số đếm — nhưng sau đó các phân tích viên xác nhận mẫu chưa từng được lấy. Tình trạng tương tự cũng xuất hiện ở một nhà máy khác vào tháng 5.`},
+      {ko:`<strong>하룻밤 사이 바뀐 플레이트</strong> — 한 무균 OTC 제조소(6월)에서 조사관이 인큐베이터에서 증식이 보이는 인원 모니터링 플레이트를 확인했는데, 다음 날 같은 식별번호의 플레이트는 깨끗했습니다. 원본은 폐기되고 교체된 것으로 확인됐습니다.`,
+       en:`<strong>Plates swapped overnight.</strong> At a sterile OTC site (June), an investigator saw personnel monitoring plates with visible growth in the incubator; the next day, plates with the same identification were clean. The originals had been discarded and replaced.`,
+       vn:`<strong>Đĩa bị thay qua đêm.</strong> Tại một nhà máy OTC vô trùng (tháng 6), thanh tra viên thấy các đĩa giám sát nhân sự có khuẩn lạc trong tủ ấm; hôm sau, những đĩa cùng mã nhận dạng lại sạch trơn. Các đĩa gốc đã bị bỏ đi và thay thế.`},
+      {ko:`<strong>세고 나서 버린 플레이트</strong> — 한 미국 OTC 제조소(3월)에서 음성 플레이트가 그 시점에 기록되지 않고 나중에 자동으로 0 처리됐으며, 20 CFU로 집계된 플레이트 하나는 그 수치가 기록되지 않은 채 폐기됐습니다.`,
+       en:`<strong>A plate counted, then discarded.</strong> At a US OTC site (March), negative plates were not recorded at the time and blanks were later defaulted to zero; one plate counted at 20 CFU was discarded without the count ever being written down.`,
+       vn:`<strong>Đĩa đã đếm rồi bị bỏ.</strong> Tại một nhà máy OTC ở Mỹ (tháng 3), các đĩa âm tính không được ghi ngay lúc đó và ô trống sau này mặc định thành 0; một đĩa đã đếm được 20 CFU bị bỏ đi mà con số không hề được ghi lại.`},
+      {ko:`<strong>빈 원시기록, 완성된 보고서</strong> — 한 위탁시험기관(8월)에서는 원시자료 기록지의 집락 수 칸이 비어 있는데, 고객에게 보낸 요약 보고서에는 최종 수치가 적혀 있었습니다.`,
+       en:`<strong>Blank raw data, finished report.</strong> At a contract testing laboratory (August), raw data sheets had blank spaces where plate counts belonged, while the summary reports sent to customers showed final counts.`,
+       vn:`<strong>Dữ liệu gốc để trống, báo cáo đã hoàn chỉnh.</strong> Tại một phòng thí nghiệm hợp đồng (tháng 8), phiếu dữ liệu gốc để trống ở ô số khuẩn lạc, trong khi báo cáo tóm tắt gửi khách hàng lại ghi đầy đủ kết quả cuối.`}
+    ]},
+
+    {type:"p", text:{
+      ko:`네 장면 모두 출발점은 비슷합니다. <strong>바빴고, 결과가 늘 좋았고, 한 번쯤은 괜찮아 보였습니다.</strong> 그러나 결말은 같지 않았습니다. 이 사례들의 제조소 다수가 수입 경보에 올랐고, 회수가 뒤따랐으며, 일부는 미국향 생산을 중단했습니다. 무균 사이트에서는 특히 치명적입니다. <strong>미생물 데이터가 무균성의 증거인데, 그 데이터를 믿을 수 없게 되면 제품을 방어할 근거 자체가 사라집니다.</strong>`,
+      en:`All four start the same way: <strong>people were busy, results were always good, and once seemed harmless.</strong> The endings were not the same. Many of these sites went onto import alert, recalls followed, and some suspended US production. At a sterile site it cuts deepest: <strong>microbiology data is the evidence of sterility, and once it cannot be trusted, the firm loses the very basis on which it would defend its product.</strong>`,
+      vn:`Cả bốn tình huống đều bắt đầu giống nhau: <strong>mọi người đều bận, kết quả luôn tốt, và một lần thì có vẻ vô hại.</strong> Nhưng kết cục thì không giống nhau. Nhiều nhà máy trong số này bị đưa vào danh sách cảnh báo nhập khẩu, thu hồi diễn ra sau đó, và một số phải ngừng sản xuất cho thị trường Mỹ. Ở nhà máy vô trùng, hậu quả còn nặng hơn: <strong>dữ liệu vi sinh chính là bằng chứng của tính vô trùng, và một khi không thể tin được nữa, doanh nghiệp mất đi chính cơ sở để bảo vệ sản phẩm của mình.</strong>`}},
+
+    {type:"h2", text:{ko:`그래서 무엇을 바꾸면 되나`, en:`So what actually changes this`, vn:`Vậy cần thay đổi điều gì`}},
+
+    {type:"figure", img:"img/v09_scene3_right.webp", cap:{
+      ko:`고유번호를 붙인 플레이트, 타임스탬프가 남는 사진, 두 번째 판독자. 숫자 하나가 증거 세 개로 바뀝니다.`,
+      en:`A uniquely labelled plate, a time-stamped photograph, a second reader. One number becomes three pieces of evidence.`,
+      vn:`Đĩa có mã riêng, ảnh chụp có dấu thời gian, người đọc thứ hai. Một con số trở thành ba bằng chứng.`}},
+
+    {type:"p", text:{
+      ko:`주목할 점은 FDA가 요구한 개선책이 <strong>"점검 기록을 더 잘 검토하라"가 아니었다</strong>는 것입니다. FDA는 미생물 검체 하나하나에 대한 <strong>인수인계 기록(chain of custody)</strong>을 요구했습니다. 고유 라벨, 검체를 다룬 모든 사람의 서명, 채취부터 판독까지 각 단계의 날짜와 시각, <strong>모든 플레이트의 타임스탬프 사진</strong>, 그리고 품질부서의 확인입니다.`,
+      en:`What stands out is that the remedy FDA asked for was <strong>not "review your audit trails better"</strong>. FDA asked for a <strong>chain of custody</strong> for every microbiology sample: unique labels, signatures of everyone who handles the sample, the date and time of each step from collection to reading, <strong>time-stamped photographs of all plates</strong>, and quality assurance verification.`,
+      vn:`Điều đáng chú ý là biện pháp FDA yêu cầu <strong>không phải "hãy rà soát nhật ký kiểm tra kỹ hơn"</strong>. FDA yêu cầu một <strong>chuỗi lưu giữ (chain of custody)</strong> cho từng mẫu vi sinh: nhãn riêng, chữ ký của mọi người từng tiếp xúc với mẫu, ngày giờ của từng bước từ khi lấy đến khi đọc, <strong>ảnh chụp có dấu thời gian của tất cả các đĩa</strong>, và sự xác nhận của bộ phận đảm bảo chất lượng.`}},
+
+    {type:"p", text:{
+      ko:`사진 한 장의 의미는 생각보다 큽니다. <strong>타임스탬프 사진은 물리적 결과를 메타데이터가 있는 전자기록으로 바꿉니다.</strong> 플레이트는 폐기되어도 사진은 남습니다. 손으로 쓴 숫자만 있고 사진도, 인큐베이터 입출 대조도, 두 번째 판독자도 없는 현장은 앞선 사례들과 똑같은 위험을 안고 있습니다.`,
+      en:`One photograph matters more than it sounds. <strong>A time-stamped photograph turns a physical result into an electronic record with metadata.</strong> The plate may be discarded; the image remains. A site with only a handwritten count — no image, no reconciliation of plates in and out of the incubator, no second reader — carries exactly the exposure those firms had.`,
+      vn:`Một tấm ảnh có ý nghĩa lớn hơn ta tưởng. <strong>Ảnh chụp có dấu thời gian biến một kết quả vật lý thành hồ sơ điện tử kèm siêu dữ liệu.</strong> Đĩa có thể bị bỏ đi, nhưng ảnh thì còn lại. Một nhà máy chỉ có số đếm viết tay — không ảnh, không đối chiếu đĩa ra vào tủ ấm, không người đọc thứ hai — đang mang đúng rủi ro mà các doanh nghiệp kia đã gặp.`}},
+
+    {type:"check", head:{ko:`우리 현장에서 점검할 것`, en:`What to check on our own floor`, vn:`Những điều cần kiểm tra tại hiện trường của chúng ta`}, items:[
+      {ko:`<strong>채취하지 못했다면 '미채취'로 기록한다.</strong> 채취하지 않은 지점에 결과를 적지 않는다. 누락은 일탈로 처리될 수 있지만, 허위 기록은 데이터 완전성 위반이다.`,
+       en:`<strong>If you couldn't take it, record it as not taken.</strong> Never enter a result for a point you didn't sample. A missed point may become a deviation; a false entry is a data integrity breach.`,
+       vn:`<strong>Nếu chưa lấy được mẫu, hãy ghi là chưa lấy.</strong> Đừng bao giờ điền kết quả cho điểm bạn không lấy mẫu. Bỏ sót có thể thành sai lệch; còn ghi sai sự thật là vi phạm tính toàn vẹn dữ liệu.`},
+      {ko:`<strong>플레이트와 기록이 서로 맞는지 대조한다.</strong> 인큐베이터의 모든 플레이트가 검체 기록과 연결되고, 모든 검체 기록이 실물 플레이트와 연결되는가.`,
+       en:`<strong>Reconcile plates against records.</strong> Can every plate in the incubator be matched to a sample record, and every sample record to a plate?`,
+       vn:`<strong>Đối chiếu đĩa với hồ sơ.</strong> Mọi đĩa trong tủ ấm có khớp với một hồ sơ mẫu không, và mọi hồ sơ mẫu có khớp với một đĩa không?`},
+      {ko:`<strong>음성 결과도 그 시점에 기록한다.</strong> 빈칸을 나중에 0으로 메우지 않는다. 0도 판독한 결과다.`,
+       en:`<strong>Record negative results at the time, too.</strong> Don't let blanks default to zero later. A zero is a result that was read.`,
+       vn:`<strong>Kết quả âm tính cũng ghi ngay lúc đó.</strong> Đừng để ô trống sau này mặc định thành 0. Số 0 cũng là một kết quả đã được đọc.`},
+      {ko:`<strong>판독 전 사진을 남긴다.</strong> 고유 식별번호가 보이게, 타임스탬프와 함께. 폐기 전에 찍는다.`,
+       en:`<strong>Photograph before reading.</strong> With the unique identifier visible and a timestamp attached — and before the plate is discarded.`,
+       vn:`<strong>Chụp ảnh trước khi đọc.</strong> Sao cho thấy rõ mã nhận dạng riêng, kèm dấu thời gian — và chụp trước khi bỏ đĩa.`},
+      {ko:`<strong>이상 결과일수록 먼저 알린다.</strong> 증식이 보이는 플레이트는 숨길 대상이 아니라 조사할 대상이다. 가장 중요한 데이터는 가장 불편한 데이터다.`,
+       en:`<strong>The more unusual the result, the sooner you report it.</strong> A plate with growth is something to investigate, not to hide. The most important data is the most uncomfortable data.`,
+       vn:`<strong>Kết quả càng bất thường thì càng phải báo sớm.</strong> Một đĩa có khuẩn lạc là thứ để điều tra, không phải để giấu. Dữ liệu quan trọng nhất chính là dữ liệu khó chịu nhất.`}
+    ]},
+
+    {type:"p", text:{
+      ko:`Mr. Plate는 결국 기록지에 '미채취'로 적고 Mr. Trail에게 보고했습니다. 해당 지점은 일탈로 평가되었고, 다음 배치 전에 재채취가 이루어졌습니다. 번거로운 하루였지만, <strong>그 기록은 끝까지 사실이었습니다.</strong> 그리고 팀은 교대 막바지 지점을 먼저 돌도록 샘플링 순서를 바꿨습니다. 한 사람의 실수를 체계로 받은 것입니다.`,
+      en:`In the end Mr. Plate wrote "not sampled" on the sheet and reported it to Mr. Trail. The point was assessed as a deviation and re-sampled before the next batch. It made for a tiresome day — but <strong>the record stayed true all the way through.</strong> And the team reordered the sampling route so the end-of-shift points come first. One person's slip was answered with a system.`,
+      vn:`Cuối cùng Mr. Plate ghi "chưa lấy mẫu" vào phiếu và báo cáo với Mr. Trail. Điểm đó được đánh giá là sai lệch và được lấy mẫu lại trước lô kế tiếp. Đó là một ngày phiền toái — nhưng <strong>hồ sơ vẫn đúng sự thật từ đầu đến cuối.</strong> Và cả nhóm đã đổi lại thứ tự lấy mẫu để những điểm cuối ca được đi trước. Sơ suất của một người được đáp lại bằng một hệ thống.`}},
+
+    {type:"hr"},
+
+    {type:"h2", text:{ko:`무엇이 핵심인가 — 플레이트와 기록의 일치`, en:`The key idea — plate and record must agree`, vn:`Điều cốt lõi — đĩa thạch và hồ sơ phải khớp nhau`}},
+
+    {type:"reg", rows:[
+      {dt:{ko:`원칙`, en:`Principle`, vn:`Nguyên tắc`}, dd:{
+        ko:`모든 검체는 <strong>고유 식별 → 채취 → 배양 → 판독 → 기록</strong>의 각 단계가 사람·시각과 함께 추적되어야 한다. 판독 전 <strong>타임스탬프 사진</strong>과 인큐베이터 입출 대조로 숫자를 뒷받침한다.`,
+        en:`Every sample must be traceable through <strong>unique ID → collection → incubation → reading → record</strong>, each step tied to a person and a time. Back the number with a <strong>time-stamped photograph</strong> before reading and with reconciliation of plates in and out of the incubator.`,
+        vn:`Mọi mẫu phải truy vết được qua <strong>mã riêng → lấy mẫu → ủ → đọc → ghi chép</strong>, mỗi bước gắn với một người và một thời điểm. Hãy củng cố con số bằng <strong>ảnh chụp có dấu thời gian</strong> trước khi đọc và bằng việc đối chiếu đĩa ra vào tủ ấm.`}},
+      {dt:{ko:`금지`, en:`Never`, vn:`Không được`}, dd:{
+        ko:`채취하지 않은 검체의 결과 기재, 증식 플레이트의 폐기·교체, 판독 후 수치 미기재 폐기, 빈칸의 사후 0 처리, 원시기록 없이 작성한 요약 보고서.`,
+        en:`Entering results for samples never collected, discarding or replacing plates with growth, discarding a plate after reading without recording the count, defaulting blanks to zero afterwards, issuing a summary report with no raw data behind it.`,
+        vn:`Ghi kết quả cho mẫu chưa từng lấy, bỏ hoặc thay đĩa có khuẩn lạc, bỏ đĩa sau khi đọc mà không ghi số đếm, sau này mặc định ô trống thành 0, phát hành báo cáo tóm tắt không có dữ liệu gốc.`}},
+      {dt:{ko:`문화`, en:`Culture`, vn:`Văn hóa`}, dd:{
+        ko:`바쁜 교대와 촉박한 일정은 개인의 문제가 아니라 <strong>설계의 문제</strong>다. 누락을 솔직히 말할 수 있어야 재채취가 가능하고, 재채취가 가능해야 기록이 사실로 남는다.`,
+        en:`A rushed shift and a tight schedule are not an individual's failing but a <strong>design problem</strong>. Only when a miss can be said out loud can it be re-sampled — and only then does the record stay true.`,
+        vn:`Ca làm gấp gáp và lịch trình chật chội không phải lỗi của cá nhân mà là <strong>vấn đề của thiết kế</strong>. Chỉ khi nói ra được thiếu sót thì mới lấy lại mẫu được — và chỉ khi đó hồ sơ mới còn đúng sự thật.`}}
+    ], note:`관련 근거 · 21 CFR 211.194 (실험실 기록) · 21 CFR 211.22 (품질관리부서) · EU GMP Annex 1 · PIC/S PI 041 · ALCOA+ Principles · FDA 2026 Warning Letters`},
+
+    {type:"h2", text:{ko:`기억할 한 문장`, en:`One line to remember`, vn:`Một câu để ghi nhớ`}},
+
+    {type:"quote", text:{
+      ko:`"플레이트를 버리면, 손으로 쓴 숫자가 유일한 기록이 된다. 그 숫자 뒤에 아무것도 없다면, 그것은 데이터가 아니라 주장일 뿐이다."`,
+      en:`"Discard the plate and the handwritten number is the only record left. With nothing behind it, that number is not data — it is a claim."`,
+      vn:`"Bỏ đĩa đi thì con số viết tay là hồ sơ duy nhất còn lại. Nếu phía sau nó không có gì, đó không phải dữ liệu — mà chỉ là một lời khẳng định."`}},
+
+    {type:"cta", buttons:[
+      {label:{ko:`이어 보기 · VOL.06 미리 적은 N/A →`, en:`Related · VOL.06 The N/A written in advance →`, vn:`Liên quan · VOL.06 Chữ N/A ghi trước →`}, href:"vol06.html", primary:true},
+      {label:{ko:`QC DI 퀴즈 풀어보기`, en:`Take the QC DI Quiz`, vn:`Làm Quiz DI của QC`}, href:"https://avenzia.github.io/qc-gmp-quiz"},
+      {label:{ko:`레터 목록`, en:`All letters`, vn:`Danh sách thư`}, href:"../index.html#di-letter"}
+    ]},
+
+    {type:"disclaimer", text:{
+      ko:`※ 등장인물(Mr. Plate, Mr. Trail)과 사내 에피소드는 교육을 위한 가상의 시나리오이며 실제와 무관합니다. 본문에 인용한 지적 사례는 2026년 FDA가 공개한 경고서한의 내용을 요약한 것으로, 교육 목적상 업체명은 표기하지 않았습니다. 삽화는 생성형 이미지로 제작되었습니다.`,
+      en:`※ The characters (Mr. Plate, Mr. Trail) and the in-house episode are a fictional training scenario and are not real. The cited findings summarize FDA warning letters published in 2026; company names are omitted for training purposes. Illustrations are AI-generated.`,
+      vn:`※ Các nhân vật (Mr. Plate, Mr. Trail) và tình huống nội bộ là kịch bản hư cấu phục vụ đào tạo, không có thật. Các phát hiện được trích dẫn là tóm tắt từ thư cảnh báo do FDA công bố năm 2026; tên doanh nghiệp được lược bỏ vì mục đích đào tạo. Hình minh họa do AI tạo.`}}
+  ]
+};
+</script>
+<script src="letter.js"></script>
+</body>
+</html>
